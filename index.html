@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Слайдер: Картинка → Видео</title>
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="slider-container">
+    <div class="slider-track" id="sliderTrack">
+
+        <!-- ========================================== -->
+        <!-- ПАРА 1 -->
+        <!-- ========================================== -->
+        <div class="slide active" data-pair="1" data-type="image">
+            <img src="images/1.jpg" alt="Кот и крыса на скейтбордах — постер" loading="lazy" />
+            <div class="slide-label">🎬 Постер: roadrunner  койот</div>
+        </div>
+
+        <!-- ПАРА 1 -->
+        <div class="slide" data-pair="1" data-type="video">
+            <video controls preload="metadata" playsinline>
+                <source src="video/1.mp4" type="video/mp4" />
+                Ваш браузер не поддерживает видео.
+            </video>
+            <div class="slide-label">🏁 Соревнование: roadrunner  койот</div>
+        </div>
+
+        <!-- ========================================== -->
+        <!-- ПАРА 2 -->
+        <!-- ========================================== -->
+        <div class="slide" data-pair="2" data-type="image">
+            <img src="images/2.jpg" alt="Космический пейзаж — постер" loading="lazy" />
+            <div class="slide-label"> Постер: roadrunner и койот</div>
+        </div>
+
+        <!-- ПАРА 2 -->
+        <div class="slide" data-pair="2" data-type="video">
+            <video controls preload="metadata" playsinline>
+                <source src="video/2.mp4" type="video/mp4" />
+                Ваш браузер не поддерживает видео.
+            </video>
+            <div class="slide-label"> roadrunner и койот(движение)</div>
+        </div>
+
+        <!-- ========================================== -->
+        <!-- ПАРА 3 -->
+        <!-- ========================================== -->
+        <div class="slide" data-pair="3" data-type="image">
+            <img src="images/3.jpg" alt="Городской закат — постер" loading="lazy" />
+            <div class="slide-label"> Постер: на перегонки</div>
+        </div>
+
+        <!-- ПАРА 3 -->
+        <div class="slide" data-pair="3" data-type="video">
+            <video controls preload="metadata" playsinline>
+                <source src="video/3.mp4" type="video/mp4" />
+                Ваш браузер не поддерживает видео.
+            </video>
+            <div class="slide-label">⏳ на перегонки (таймлапс)</div>
+        </div>
+
+        <!-- ========================================== -->
+        <!-- ПАРА 4 -->
+        <!-- ========================================== -->
+        <div class="slide" data-pair="4" data-type="image">
+            <img src="images/4.jpg" alt="Городской закат — постер" loading="lazy" />
+            <div class="slide-label"> Постер: Городской закат</div>
+        </div>
+
+        <!-- ПАРА 4 -->
+        <div class="slide" data-pair="4" data-type="video">
+            <video controls preload="metadata" playsinline>
+                <source src="video/4.mp4" type="video/mp4" />
+                Ваш браузер не поддерживает видео.
+            </video>
+            <div class="slide-label"> Городской закат (таймлапс)</div>
+        </div>
+
+        <!-- ========================================== -->
+        <!-- ПАРА 5 -->
+        <!-- ========================================== -->
+        <div class="slide" data-pair="5" data-type="image">
+            <img src="images/5.jpg" alt="Городской закат — постер" loading="lazy" />
+            <div class="slide-label">Постер: Наказание</div>
+        </div>
+
+        <!-- ПАРА 5 -->
+        <div class="slide" data-pair="5" data-type="video">
+            <video controls preload="metadata" playsinline>
+                <source src="video/5.mp4" type="video/mp4" />
+                Ваш браузер не поддерживает видео.
+            </video>
+            <div class="slide-label">Наказание (таймлапс)</div>
+        </div>
+
+        <!-- ========================================== -->
+        <!-- ПАРА 6 -->
+        <!-- ========================================== -->
+        <div class="slide" data-pair="6" data-type="image">
+            <img src="images/6.jpg" alt="Городской закат — постер" loading="lazy" />
+            <div class="slide-label">Постер: Почтовый фургон</div>
+        </div>
+
+        <!-- ПАРА 6 -->
+        <div class="slide" data-pair="6" data-type="video">
+            <video controls preload="metadata" playsinline>
+                <source src="video/6.mp4" type="video/mp4" />
+                Ваш браузер не поддерживает видео.
+            </video>
+            <div class="slide-label">Почтовый фургон(таймлапс)</div>
+        </div>
+
+        <!-- ========================================== -->
+        <!-- ПАРА 7 -->
+        <!-- ========================================== -->
+        <div class="slide" data-pair="7" data-type="image">
+            <img src="images/7.jpg" alt="Городской закат — постер" loading="lazy" />
+            <div class="slide-label">roadrunner и койот</div>
+        </div>
+
+        <!-- ПАРА 7  -->
+        <div class="slide" data-pair="7" data-type="video">
+            <video controls preload="metadata" playsinline>
+                <source src="video/7.mp4" type="video/mp4" />
+                Ваш браузер не поддерживает видео.
+            </video>
+            <div class="slide-label">roadrunner и койот (таймлапс)</div>
+        </div>
+
+
+    </div>
+
+    <!-- Кнопки -->
+    <button class="slider-btn prev" id="prevBtn" aria-label="Предыдущий">❮</button>
+    <button class="slider-btn next" id="nextBtn" aria-label="Следующий">❯</button>
+
+    <!-- Точки -->
+    <div class="dots-container" id="dotsContainer"></div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
